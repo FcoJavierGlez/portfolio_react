@@ -151,6 +151,11 @@ article:hover {
   transition: color 0.1s ease-in-out;
 }
 
+li svg {
+  height: 20px;
+  width: 20px;
+}
+
 .angular {
   background-color: rgb(216, 38, 38);
 }
@@ -171,10 +176,39 @@ article:hover {
   background-color: rgb(149, 64, 219);
 }
 
+.mongodb {
+  background-color: rgb(19, 175, 0);
+}
+
 .tailwind {
   background-color: rgb(38, 100, 216);
 }
 
 .react {
   background-color: rgb(29, 125, 204);
+}
+
+.nestjs {
+  background-color: rgb(40, 40, 40);
+}
+
+.docker {
+  background-color: rgb(38, 100, 216);
+}
+
+.postgresql {
+  background-color: rgb(74 81 180);
+}
+
+.jwt {
+  background: rgb(0 0 0);
+}
+
+.nodemailer {
+  background: rgb(235, 235, 235);
+  color: black;
+}
+
+.swagger {
+  background: rgb(45, 120, 0);
 }

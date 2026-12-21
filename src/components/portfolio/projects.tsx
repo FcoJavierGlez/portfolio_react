@@ -16,13 +16,6 @@ function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="group grid overflow-hidden rounded-2xl border border-border bg-card md:grid-cols-2 cursor-pointer">
       <div className="relative aspect-video overflow-hidden bg-muted md:aspect-auto md:min-h-72">
-        {/* <img
-          src={project.image}
-          alt={`Captura del proyecto ${project.title}`}
-          loading="lazy"
-          decoding="async"
-          className="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none"
-        /> */}
         <ProjectCarousel
           images={project.images}
           title={project.title}
@@ -30,8 +23,13 @@ function ProjectCard({ project }: { project: Project }) {
       </div>
 
       <div className="flex flex-col gap-4 p-6 sm:p-8">
-        <h3 className="text-xl font-bold tracking-tight text-card-foreground">{project.title}</h3>
-        <ul className="flex flex-wrap gap-2" aria-label="Tecnologías usadas">
+        <div>
+          <h3 className="text-xl font-bold tracking-tight text-card-foreground">{project.title}</h3>
+          <div className='font-semibold'>
+            <span className="text-primary">{project.kind} project</span>
+          </div>
+        </div>
+        <ul className="my-4 flex flex-wrap gap-2" aria-label="Tecnologías usadas">
           {
             project.tech.map((tech) => (
               <TechLabel techName={tech}/>
@@ -39,9 +37,6 @@ function ProjectCard({ project }: { project: Project }) {
           }
         </ul>
 
-        <div className='font-semibold'>
-          <span className="text-foreground">{project.kind}</span>
-        </div>
         <p className="leading-relaxed text-pretty text-muted-foreground">
           {project.description}
         </p>

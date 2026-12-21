@@ -41,9 +41,12 @@ export const Owner = () => {
             </span>
             .
             <br />
-            Creo SPA robustas y accesibles con{' '}
-            <span className="font-semibold text-primary">React</span> y <span className="font-semibold text-primary">Angular</span> usando{' '}
-            <span className="font-semibold text-primary">TypeScript</span>.
+            Programo aplicaciones de <span className="font-semibold text-primary">Frontend</span> y {' '}
+            <span className="font-semibold text-primary">Backend</span>, principalmente con: <span className="font-semibold text-foreground">React</span>, {' '}
+            <span className="font-semibold text-foreground">Angular</span> y <span className="font-semibold text-foreground">NestJS</span>; {' '} 
+            empleando el lenguaje de <span className="font-semibold text-foreground">TypeScript</span>. También desarrollo baterías de {' '}
+            <span className="font-semibold text-primary">pruebas automatizadas</span> {' '}
+            con <span className="font-semibold text-foreground">Java</span> y <span className="font-semibold text-foreground">Selenium</span>.
           </p>
         </div>
 

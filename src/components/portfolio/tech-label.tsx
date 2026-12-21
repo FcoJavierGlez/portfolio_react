@@ -1,4 +1,4 @@
-import { AngularIcon, AngularMaterialIcon, BootstrapIcon, ReactIcon, TailwindIcon, TypeScriptIcon } from "./brand-icons";
+import { AngularIcon, AngularMaterialIcon, BootstrapIcon, DockerIcon, JwtIcon, MongoDBIcon, NestJsIcon, NodemailerIcon, PostgreSQLIcon, ReactIcon, SwaggerIcon, TailwindIcon, TypeScriptIcon } from "./brand-icons";
 
 
 interface Props {
@@ -38,6 +38,13 @@ const getTechIcon = (tech: string) => {
                     icon: (<BootstrapIcon className={globalClassName}/>)
                 }
             );
+        case /^mongodb$/.test(techName): 
+            return (
+                {
+                    bgColor: 'mongodb',
+                    icon: (<MongoDBIcon className={globalClassName}/>)
+                }
+            );
         case /^tailwind/.test(techName): 
             return (
                 {
@@ -52,7 +59,49 @@ const getTechIcon = (tech: string) => {
                     icon: (<ReactIcon className={globalClassName}/>)
                 }
             );
-    
+        case /^nestjs$/.test(techName): 
+            return (
+                {
+                    bgColor: 'nestjs',
+                    icon: (<NestJsIcon className={globalClassName}/>)
+                }
+            );
+        case /^docker$/.test(techName): 
+            return (
+                {
+                    bgColor: 'docker',
+                    icon: (<DockerIcon className={globalClassName}/>)
+                }
+            );
+        case /^postgresql$/.test(techName): 
+            return (
+                {
+                    bgColor: 'postgresql',
+                    icon: (<PostgreSQLIcon className={globalClassName}/>)
+                }
+            );
+        case /^jwt$/.test(techName): 
+            return (
+                {
+                    bgColor: 'jwt',
+                    icon: (<JwtIcon className={globalClassName}/>)
+                }
+            );
+        case /^nodemailer$/.test(techName): 
+            return (
+                {
+                    bgColor: 'nodemailer',
+                    icon: (<NodemailerIcon className={globalClassName}/>)
+                }
+            );
+        case /^swagger$/.test(techName): 
+            return (
+                {
+                    bgColor: 'swagger',
+                    icon: (<SwaggerIcon className={globalClassName}/>)
+                }
+            );
+
         default:
             return (
                 {
@@ -68,7 +117,7 @@ export const TechLabel = ( { techName }: Props ) => {
     <li
         key={techName}
         className={
-            `flex flex-wrap gap-2 rounded-md px-2 py-0.5 font-mono text-xs font-medium text-white ${getTechIcon(techName)?.bgColor}`
+            `flex flex-wrap items-center gap-2 rounded-md px-2 py-0.5 font-mono text-base font-medium text-white ${getTechIcon(techName)?.bgColor}`
         }
         >
         { getTechIcon(techName)?.icon }

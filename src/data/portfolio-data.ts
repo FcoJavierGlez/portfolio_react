@@ -8,7 +8,7 @@ export const navLinks = [
 
 export const profile = {
   name: 'Francisco Javier',
-  role: 'Frontend Developer',
+  role: 'QA Automation Engineer | Fullstack Developer',
   location: 'Córdoba, España',
   photo: `/images/profile_photo.png`,
   github: 'https://github.com/FcoJavierGlez',

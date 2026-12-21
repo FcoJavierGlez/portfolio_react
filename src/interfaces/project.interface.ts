@@ -11,4 +11,4 @@ export type Project = {
   }
 }
 
-export type ProjectKind = 'Frontend' | 'Backend' | 'Testing';
+export type ProjectKind = 'Frontend' | 'Backend' | 'Fullstack' | 'Testing';
