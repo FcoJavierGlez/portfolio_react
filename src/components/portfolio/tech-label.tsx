@@ -117,7 +117,7 @@ export const TechLabel = ( { techName }: Props ) => {
     <li
         key={techName}
         className={
-            `flex flex-wrap items-center gap-2 rounded-md px-2 py-0.5 font-mono text-base font-medium text-white ${getTechIcon(techName)?.bgColor}`
+            `flex flex-wrap items-center gap-2 rounded-md px-2 py-0.5 font-mono text-sm font-medium text-white ${getTechIcon(techName)?.bgColor}`
         }
         >
         { getTechIcon(techName)?.icon }
