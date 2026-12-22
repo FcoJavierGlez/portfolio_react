@@ -41,7 +41,7 @@ export const projects: Project[] = [
       `/images/projects/amazona/shopping_cart_1.png`,
       `/images/projects/amazona/pay_1.png`,
     ],
-    tech: ['Angular 12', 'Angular Material', 'Bootstrap 5', 'TypeScript', 'MongoDB'],
+    tech: ['Angular 12', 'Angular Material', 'Bootstrap 5', 'MongoDB', 'TypeScript'],
     links: {
       github: 'https://github.com/FcoJavierGlez/tienda-online',
       // preview: 'https://example.com',
