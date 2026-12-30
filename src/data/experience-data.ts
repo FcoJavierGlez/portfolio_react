@@ -2,7 +2,7 @@ import type { Experience } from "@/interfaces/experience.interface";
 
 export const experiences: Experience[] = [
   {
-    role: 'QA Automation Engineer | QA DevOps (CI/CD)',
+    role: 'QA Automation Tester | QA DevOps (CI/CD)',
     company: 'NTT DATA',
     period: 'Noviembre 2021 - Mayo 2026',
     description:

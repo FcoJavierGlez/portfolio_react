@@ -165,7 +165,7 @@ export const SonnerIcon = (props: IconProps) => {
         width="52"
         height="26"
         rx="6"
-        fill="Canvas"
+        fill="#000"
         stroke="currentColor"
         stroke-width="2.5"
       />

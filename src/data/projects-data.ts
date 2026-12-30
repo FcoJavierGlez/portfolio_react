@@ -3,6 +3,7 @@ import type { Project } from "@/interfaces/project.interface";
 // const URL = import.meta.env.BASE_URL;
 
 export const projects: Project[] = [
+  //Ever-Shopping (Backend)
   {
     title: 'Ever Shopping | E-commerce - API REST',
     kind: 'Backend',
@@ -28,6 +29,7 @@ export const projects: Project[] = [
       // youtube: 'https://www.youtube.com',
     },
   },
+  //Teslo-Shop (React)
   {
     title: 'Teslo-Shop | E-commerce (React ver.)',
     kind: 'Frontend',
@@ -52,6 +54,7 @@ export const projects: Project[] = [
       // youtube: 'https://www.youtube.com/watch?v=g4le1tt5_as',
     },
   },
+  //Amazona (Angular)
   {
     title: 'Amazona | E-commerce - Amazon like',
     kind: 'Fullstack',
