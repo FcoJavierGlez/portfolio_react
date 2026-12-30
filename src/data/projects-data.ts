@@ -29,6 +29,30 @@ export const projects: Project[] = [
     },
   },
   {
+    title: 'Teslo-Shop | E-commerce (React ver.)',
+    kind: 'Frontend',
+    description:
+      `Tienda de ropa online basada en la marca Tesla. Autenticación y autorización con JWT. 
+      Dashboard (perfil admin) con apartado de análisis de datos, gestión de productos: 
+      creación, edición, eliminación y subida de imágenes. Búsqueda de productos por etiquetas o nombre. 
+      Filtro de productos por categoría, precio y talla.`,
+    images: [
+      `/images/projects/teslo-shop_react/teslo_shop_1.png`,
+      `/images/projects/teslo-shop_react/teslo_shop_2.png`,
+      `/images/projects/teslo-shop_react/teslo_shop_3.png`,
+      `/images/projects/teslo-shop_react/teslo_shop_4.png`,
+      `/images/projects/teslo-shop_react/teslo_shop_5.png`,
+      `/images/projects/teslo-shop_react/teslo_shop_6.png`,
+      `/images/projects/teslo-shop_react/teslo_shop_7.png`,
+    ],
+    tech: ['React', 'Tailwind CSS', 'ShadCN', 'TanStack', 'Sonner', 'Zustand', 'TypeScript'],
+    links: {
+      github: 'https://github.com/FcoJavierGlez/Teslo-Shop_React',
+      // preview: 'https://example.com',
+      // youtube: 'https://www.youtube.com/watch?v=g4le1tt5_as',
+    },
+  },
+  {
     title: 'Amazona | E-commerce - Amazon like',
     kind: 'Fullstack',
     description:

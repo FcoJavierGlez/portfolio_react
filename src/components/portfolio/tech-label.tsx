@@ -1,4 +1,4 @@
-import { AngularIcon, AngularMaterialIcon, BootstrapIcon, DockerIcon, JwtIcon, MongoDBIcon, NestJsIcon, NodemailerIcon, PostgreSQLIcon, ReactIcon, SwaggerIcon, TailwindIcon, TypeScriptIcon } from "./brand-icons";
+import { AngularIcon, AngularMaterialIcon, BootstrapIcon, DockerIcon, JwtIcon, MongoDBIcon, NestJsIcon, NodemailerIcon, PostgreSQLIcon, ReactIcon, ShadCNIcon, SonnerIcon, SwaggerIcon, TailwindIcon, TanStackIcon, TypeScriptIcon, ZustandIcon } from "./brand-icons";
 
 
 interface Props {
@@ -20,7 +20,7 @@ const getTechIcon = (tech: string) => {
         case /^angular material$/.test(techName): 
             return (
                 {
-                    bgColor: 'angular_material',
+                    bgColor: techName.replaceAll(" ", "_"),
                     icon: (<AngularMaterialIcon className={globalClassName}/>)
                 }
             );
@@ -41,14 +41,14 @@ const getTechIcon = (tech: string) => {
         case /^mongodb$/.test(techName): 
             return (
                 {
-                    bgColor: 'mongodb',
+                    bgColor: techName,
                     icon: (<MongoDBIcon className={globalClassName}/>)
                 }
             );
         case /^tailwind/.test(techName): 
             return (
                 {
-                    bgColor: 'tailwind',
+                    bgColor: techName.replaceAll(" ", "_"),
                     icon: (<TailwindIcon className={globalClassName}/>)
                 }
             );
@@ -59,45 +59,73 @@ const getTechIcon = (tech: string) => {
                     icon: (<ReactIcon className={globalClassName}/>)
                 }
             );
+        case /^shadcn/.test(techName): 
+            return (
+                {
+                    bgColor: techName,
+                    icon: (<ShadCNIcon className={globalClassName}/>)
+                }
+            );
+        case /^tanstack/.test(techName): 
+            return (
+                {
+                    bgColor: techName,
+                    icon: (<TanStackIcon className={globalClassName}/>)
+                }
+            );
+        case /^sonner/.test(techName): 
+            return (
+                {
+                    bgColor: techName,
+                    icon: (<SonnerIcon className={globalClassName}/>)
+                }
+            );
+        case /^zustand/.test(techName): 
+            return (
+                {
+                    bgColor: techName,
+                    icon: (<ZustandIcon className={globalClassName}/>)
+                }
+            );
         case /^nestjs$/.test(techName): 
             return (
                 {
-                    bgColor: 'nestjs',
+                    bgColor: techName,
                     icon: (<NestJsIcon className={globalClassName}/>)
                 }
             );
         case /^docker$/.test(techName): 
             return (
                 {
-                    bgColor: 'docker',
+                    bgColor: techName,
                     icon: (<DockerIcon className={globalClassName}/>)
                 }
             );
         case /^postgresql$/.test(techName): 
             return (
                 {
-                    bgColor: 'postgresql',
+                    bgColor: techName,
                     icon: (<PostgreSQLIcon className={globalClassName}/>)
                 }
             );
         case /^jwt$/.test(techName): 
             return (
                 {
-                    bgColor: 'jwt',
+                    bgColor: techName,
                     icon: (<JwtIcon className={globalClassName}/>)
                 }
             );
         case /^nodemailer$/.test(techName): 
             return (
                 {
-                    bgColor: 'nodemailer',
+                    bgColor: techName,
                     icon: (<NodemailerIcon className={globalClassName}/>)
                 }
             );
         case /^swagger$/.test(techName): 
             return (
                 {
-                    bgColor: 'swagger',
+                    bgColor: techName,
                     icon: (<SwaggerIcon className={globalClassName}/>)
                 }
             );
@@ -105,7 +133,7 @@ const getTechIcon = (tech: string) => {
         default:
             return (
                 {
-                    bgColor: 'bg-accent',
+                    bgColor: techName.replaceAll(" ", "_"),
                     icon: (<></>)
                 }
             )

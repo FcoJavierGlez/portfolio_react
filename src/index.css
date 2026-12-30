@@ -160,12 +160,8 @@ li svg {
   background-color: rgb(216, 38, 38);
 }
 
-.angular_material {
+.angular_material, .nestjs, .sonner {
   background-color: rgb(40, 40, 40);
-}
-
-.boostrap {
-  background-color: rgb(216, 38, 38);
 }
 
 .typescript {
@@ -180,7 +176,7 @@ li svg {
   background-color: rgb(19, 175, 0);
 }
 
-.tailwind {
+.tailwind, .tailwind_css, .docker {
   background-color: rgb(38, 100, 216);
 }
 
@@ -188,20 +184,16 @@ li svg {
   background-color: rgb(29, 125, 204);
 }
 
-.nestjs {
-  background-color: rgb(40, 40, 40);
-}
-
-.docker {
-  background-color: rgb(38, 100, 216);
-}
-
 .postgresql {
   background-color: rgb(74 81 180);
 }
 
-.jwt {
+.shadcn, .jwt {
   background: rgb(0 0 0);
+}
+
+.tanstack {
+  background-color: coral;
 }
 
 .nodemailer {
@@ -211,4 +203,8 @@ li svg {
 
 .swagger {
   background: rgb(45, 120, 0);
+}
+
+.zustand {
+  background-color: rgb(43, 24, 0);
 }
